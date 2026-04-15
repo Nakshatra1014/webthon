@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - Smart Land Records</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e9edf0;
+      margin: 0;
+    }
+
+    header {
+      background: #17a2b8;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 10%;
+      gap: 40px;
+    }
+
+    .section:nth-child(even) {
+      background: #f5f7f9;
+    }
+
+    .text {
+      flex: 1;
+    }
+
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image img {
+      width: 60%;
+      max-width: 250px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Reverse layout */
+    .reverse {
+      flex-direction: row-reverse;
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+      .section {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+    .round-img{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  text-decoration:none;
+}
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1><a href="dashboard.html"><img src="image/logo.png" class="round-img"></a><br>About भूRecords</h1>
+  </header>
+
+  <!-- ABOUT -->
+  <div class="section">
+    <div class="text">
+      <h2>Smart Land Records Dashboard</h2>
+      <p>
+        This system helps users easily check land ownership, legal status, and property details.
+        It reduces manual work and improves transparency.
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/pic1.jpg">
+    </div>
+  </div>
+
+  <!-- WHAT IT DOES -->
+  <div class="section reverse">
+    <div class="text">
+      <h2>What We Provide</h2>
+      <p>
+        Users can search properties using location or survey number and instantly get
+        ownership details, land records, and registration information.
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/pic2.jpg">
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="section">
+    <div class="text">
+      <h2>Key Features</h2>
+      <p>
+        🔍 Easy property search<br><br>
+        📄 Ownership details<br><br>
+        ⚠️ Legal status check<br><br>
+       
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/pic3.jpg">
+    </div>
+  </div>
+
+  <!-- GOAL -->
+  <div class="section reverse">
+    <div class="text">
+      <h2>Our Goal</h2>
+      <p>
+        To make land records digital, transparent, and accessible for everyone
+        while reducing fraud and confusion in property ownership.
+      </p>
+    </div>
+    <div class="image">
+      <img src="image/pic4.jpg">
+    </div>
+  </div>
+
+</body>
+</html>
